@@ -1,3 +1,19 @@
 <resources>
-    <string name="app_name">Lab2</string>
+    <string name="app_name">Word Counter</string>
+    <string name="hint_enter_text">Enter text here…</string>
+    <string name="btn_label">Count</string>
+    <string name="result_prefix">Count Result:</string>
+    <string name="warning_empty_text">Input cannot be empty!</string>
+
+    <string name="option_words">Words</string>
+    <string name="option_sentences">Sentences</string>
+    <string name="option_chars">Chars</string>
+    <string name="option_numbers">Numbers</string>
+
+    <string-array name="counting_options">
+        <item>@string/option_words</item>
+        <item>@string/option_sentences</item>
+        <item>@string/option_chars</item>
+        <item>@string/option_numbers</item>
+    </string-array>
 </resources>
